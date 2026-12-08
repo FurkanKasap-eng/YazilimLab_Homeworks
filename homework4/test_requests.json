@@ -1,0 +1,60 @@
+[
+  {
+    "src_ip": "10.10.1.10",
+    "method": "GET",
+    "url": "/products?id=15"
+  },
+  {
+    "src_ip": "10.10.1.20",
+    "method": "GET",
+    "url": "/products?id=1' OR 1=1--"
+  },
+  {
+    "src_ip": "10.10.1.21",
+    "method": "GET",
+    "url": "/products?id=1%27%20OR%201%3D1--"
+  },
+  {
+    "src_ip": "10.10.1.22",
+    "method": "POST",
+    "url": "/login?user=admin' UNION SELECT null, null--"
+  },
+  {
+    "src_ip": "10.10.1.30",
+    "method": "GET",
+    "url": "/search?q=%3Cscript%3Ealert(1)%3C/script%3E"
+  },
+  {
+    "src_ip": "10.10.1.31",
+    "method": "GET",
+    "url": "/profile?name=<img src=x onerror=alert(1)>"
+  },
+  {
+    "src_ip": "10.10.1.40",
+    "method": "GET",
+    "url": "/download?file=../../secret.txt"
+  },
+  {
+    "src_ip": "10.10.1.41",
+    "method": "GET",
+    "url": "/read?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd"
+  },
+  {
+    "src_ip": "10.10.1.42",
+    "method": "GET",
+    "url": "/view?file=..\\..\\windows\\system32"
+  },
+  {
+    "src_ip": "10.10.1.50",
+    "method": "GET",
+    "url": "/search?q=SQL UNION SELECT tutorial"
+  },
+  {
+    "src_ip": "10.10.1.60",
+    "method": "GET",
+    "url": "/about"
+  },
+  {
+    "src_ip": "10.10.1.70"
+  }
+]
