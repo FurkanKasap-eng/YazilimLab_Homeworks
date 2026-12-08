@@ -1,11 +1,9 @@
-# Homework 2 – JSON, Regex, CSV ve Veri Doğrulama
+# Yazılım Laboratuvarı Ödev Deposu
 
-## Ödevin Amacı
-JSONL formatındaki log verilerini okumak, hatalı JSON satırlarını try/except yapısıyla ele almak, Regex ile IP adresini doğrulamak ve filtrelenen verileri CSV dosyasına aktarmaktır.
+Bu depo, Yazılım Laboratuvarı dersi kapsamında geliştirilen haftalık ödev uygulamalarını içermektedir.
 
-## Kullanılan Veri Seti
-`datasets/events.jsonl`
+## Klasör Yapısı
 
-## Programın Çalıştırılması
-```bash
-python homework2/week03_regex_json.py
+- **`homework1/`**: 1. Hafta – Python Ortamı Kurulum Kontrolü ve Log Parser (`auth.log` analizi)
+- **`homework2/`**: 2. Hafta – JSONL Formatındaki Logların Regex ve `try/except` ile Doğrulanıp CSV'ye Aktarılması
+- **`homework3/`**: 3. Hafta – Mini Security Event REST API (Server & Client İletişimi)

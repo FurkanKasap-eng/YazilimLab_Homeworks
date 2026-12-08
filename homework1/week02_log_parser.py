@@ -1,11 +1,15 @@
 from collections import Counter
+from pathlib import Path
+
+# Dosyanın bulunduğu klasörü dinamik alır
+LOG_PATH = Path(__file__).parent / "auth.log"
 
 def parse_log():
     status_counts = Counter()
     failed_ips = Counter()
 
     # 1. auth.log dosyasını okuyoruz
-    with open("auth.log", "r", encoding="utf-8") as f:
+    with open(LOG_PATH, "r", encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if not line:  # Boş satırları atla
