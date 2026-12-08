@@ -1,0 +1,5 @@
+{"timestamp": "2026-09-21T09:00:00", "event_id": 1, "source": "auth", "src_ip": "10.10.1.12", "user": "ali", "status": "FAILED"}
+{"timestamp": "2026-09-21T09:02:00", "event_id": 2, "source": "auth", "src_ip": "10.10.1.11", "user": "veli", "status": "SUCCESS"}
+{"timestamp": "2026-09-21T09:04:00", "event_id": 3, "source": "auth", "src_ip": "192.168.1.50", "user": "ahmet", "status": "FAILED"}
+{"timestamp": "2026-09-21T10:00:00", "event_id": 4, "source": "auth", "src_ip": "MERHABA", "user": "admin", "status": "FAILED"}
+THIS IS NOT JSON
